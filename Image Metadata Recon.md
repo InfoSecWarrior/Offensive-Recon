@@ -55,6 +55,7 @@
 | Raw\.pics.io  | EXIF, IPTC, XMP viewer, GPS mapping |
 | Pic2Map       | GPS extraction and map plotting     |
 | Exif.tools    | Quick EXIF view                     |
+| [MetadataRemover.ai Metadata Viewer](https://metadataremover.ai/metadata-viewer) | Browser-local EXIF/IPTC/XMP inspection; corroborate findings because metadata may be edited or stripped |
 | FotoForensics | Metadata and error level analysis   |
 
 ---
